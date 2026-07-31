@@ -429,7 +429,7 @@ tibble::tribble(
   
   "2026",
   "PLOS ONE",
-  "Number of peer reviews: 1",
+  "Number of peer reviews: 2",
   
   "2026",
   "I-Perception",
