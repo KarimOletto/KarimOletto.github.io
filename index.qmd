@@ -1,5 +1,8 @@
 ---
 title: "Carolina Maria Oletto"
+meta:
+    - name: "google-site-verification" 
+      content: "hZm1Emqb4L9VLG3RN5UhZrvb3hF49OJa3QuAJSD-Seg"
 image: img/me.png
 about:
   id: hero-heading
