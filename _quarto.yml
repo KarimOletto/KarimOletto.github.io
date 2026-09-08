@@ -10,17 +10,19 @@ website:
     logo: img/home.jpg
     logo-href: index.qmd
     left:
-      - about.qmd
       - text: "cv"
         href: cv.qmd
 
 format:
   html:
+    include-in-header:
+      text: |
+        <link rel="shortcut icon" href="favicon.ico"/> 
+        <script data-goatcounter="https://enricotoffalini.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+        <meta name="google-site-verification" content="hZm1Emqb4L9VLG3RN5UhZrvb3hF49OJa3QuAJSD-Seg" />
     theme:
       light: yeti
     css: styles.css
     toc: true
     page-layout: full
-
 editor: visual
-
