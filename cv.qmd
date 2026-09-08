@@ -348,6 +348,8 @@ cvevents(
 
 <ul>
 
+<li><strong>Oletto</strong>, C. M., Costalunga, F., Altieri, E., Pugliese, C., Semenzato, L., Errigo, S., Cantavenera, D., & Battaglini, L. (2026). Complementary Visual Assessment: Validation of a High-Precision Eye-Tracking Kinetic Perimetry in the Evaluation of Visual Field Deficits in Hemianopia. <em>*Restorative Neurology and Neuroscience*</em>, 09226028261480542. <https://doi.org/10.1177/09226028261480542></li>
+
 <li>Guerra, S., Roccato, M., <strong>Oletto</strong>, C. M., Ghiani, A., Bertamini, M., & Battaglini, L. (2026). At the roots of Plant Awareness Disparity (PAD): Semantic processing and numerosity perception. <em>PLOS ONE, 21</em>(5), e0343890. <https://doi.org/10.1371/journal.pone.0343890></li>
 
 <li>Contemori, G., Musa, M., Demirkapi, D., Passaggi, M., <strong>Oletto</strong>, C. M., Battaglini, L., & Bertamini, M. (2026). Sustained posterior negativity (SPN) elicited by brief (20 ms) symmetrical stimuli. <em>Frontiers in Psychology, 16</em>. <https://doi.org/10.3389/fpsyg.2025.1657531></li>
