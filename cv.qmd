@@ -430,6 +430,10 @@ tibble::tribble(
   ~year, ~journal, ~reviews,
   
   "2026",
+  "Frontiers in Psychology",
+  "Number of peer reviews: 1",
+  
+  "2026",
   "PLOS ONE",
   "Number of peer reviews: 2",
   
