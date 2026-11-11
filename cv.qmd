@@ -89,7 +89,7 @@ tibble::tribble(
     "<b>Ph.D. in Psychological Sciences</b>", "University of Padova, Italy", "01/10/2021 - 30/09/2024", 
       c("Thesis: Subjective appearance and objective discrimination of shapes in the periphery of the visual field", "https://www.research.unipd.it/handle/11577/3555573",
         "Supervisors: Prof. Marco Bertamini, Prof. Luca Battaglini"),
-    "<b>Master Degree in Neuroscience and Neuropsyhcological Rehabilitation</b>", "University of Padova, Italy", "01/10/2017 - 23/05/2020", 
+    "<b>Master Degree in Neuroscience and Neuropsychological Rehabilitation</b>", "University of Padova, Italy", "01/10/2017 - 23/05/2020", 
       c("Thesis:  Perceptual learning improves visual functions in albinistic amblyopia", "Supervisor: Prof. Clara Casco"),
     "<b>Bachelor Degree in Sciences and Techniques of Clinical and Health
 Psychology</b>", "University of Pisa, Italy", "01/10/2014 - 13/09/2017",NULL
