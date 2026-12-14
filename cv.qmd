@@ -211,6 +211,10 @@ cat("### Conferences\n\n")
 tibble::tribble(
   ~year, ~what, ~where,
   
+  "2026",
+"<b>Nordic Vision Science Network (NVSN) Meeting, Aalborg, Denmark</b>",
+"Talk: Joint measurement of contrast and spacing in crowding",
+  
   "2025",
   "<b>European Conference of Visual Perception, ECVP, Mainz, Germany</b>",
   "Poster: Sustained Posterior Negativity (SPN) in response to natural, uncontrolled symmetrical stimuli",
